@@ -17,6 +17,6 @@
       PPP
 
 
-- Decraft de la laine.
+- Decraft de la laine en fils.
 
-- Decraft du bloc de verrue du nether.
+- Decraft du bloc de verrue du nether en verrue du nether.
