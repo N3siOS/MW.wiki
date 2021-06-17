@@ -2,17 +2,19 @@
 
 - Selle 
 
-    LLL  L = Cuir
-    C*C  C = Chaines
-    F*F  F = lingot de fer
+       LLL  L = Cuir
+
+       C*C  C = Chaines
+
+       F*F  F = lingot de fer
 
 - Armure pour chevaux
 
 - Bundles
 
-    FPF  F= Fils
-    P*P  P= Peau de lapin
-    PPP
+      FPF  F= Fils
+      P*P  P= Peau de lapin
+      PPP
 
 
 - Decraft de la laine.
